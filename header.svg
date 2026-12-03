@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Lamia Chowdhury, full stack developer">
+  <defs>
+    <linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#d7e3f4"/><stop offset=".6" stop-color="#7dffb2"/><stop offset="1" stop-color="#5cd6ff"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="900" height="260" rx="16" fill="#070b12"/>
+  <g stroke="#5cd6ff" stroke-opacity=".25" stroke-width="1.2" fill="none">
+    <path id="a" d="M60 60 L220 150 L380 50 L560 170 L740 70 L850 190"/>
+    <path id="b" d="M40 210 L220 150 L430 220 L560 170 L700 230 L850 190"/>
+    <path d="M380 50 L430 220 M740 70 L700 230"/>
+  </g>
+  <g fill="#d7e3f4" fill-opacity=".7">
+    <circle cx="60" cy="60" r="3"/><circle cx="220" cy="150" r="3"/><circle cx="380" cy="50" r="3"/><circle cx="560" cy="170" r="3"/>
+    <circle cx="740" cy="70" r="3"/><circle cx="850" cy="190" r="3"/><circle cx="40" cy="210" r="3"/><circle cx="430" cy="220" r="3"/><circle cx="700" cy="230" r="3"/>
+  </g>
+  <circle r="5" fill="#7dffb2" filter="url(#glow)"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#a"/></animateMotion></circle>
+  <circle r="5" fill="#ff5cc8" filter="url(#glow)"><animateMotion dur="7.5s" begin="-2s" repeatCount="indefinite"><mpath href="#b"/></animateMotion></circle>
+  <circle r="4" fill="#ffd166" filter="url(#glow)"><animateMotion dur="9s" begin="-4s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#a"/></animateMotion></circle>
+  <text x="50" y="118" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#6f86a3">Frame 1 · src=lamia dst=you proto=HELLO/1.0</text>
+  <text x="48" y="170" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="52" font-weight="800" fill="url(#t)" letter-spacing="-1">LAMIA CHOWDHURY</text>
+  <text x="50" y="205" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" letter-spacing="6" fill="#ff5cc8">FULL STACK DEVELOPER</text>
+  <rect x="50" y="218" width="10" height="18" fill="#7dffb2"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
