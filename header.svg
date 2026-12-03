@@ -18,6 +18,6 @@
   <circle r="4" fill="#ffd166" filter="url(#glow)"><animateMotion dur="9s" begin="-4s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#a"/></animateMotion></circle>
   <text x="50" y="118" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#6f86a3">Frame 1 · src=lamia dst=you proto=HELLO/1.0</text>
   <text x="48" y="170" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="52" font-weight="800" fill="url(#t)" letter-spacing="-1">LAMIA CHOWDHURY</text>
-  <text x="50" y="205" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" letter-spacing="6" fill="#ff5cc8">FULL STACK DEVELOPER</text>
+  <text x="50" y="205" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" letter-spacing="6" fill="#ff5cc8">FRONTEND → FULL STACK DEVELOPER</text>
   <rect x="50" y="218" width="10" height="18" fill="#7dffb2"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
 </svg>
