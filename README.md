@@ -11,7 +11,7 @@ frontend   HTML · CSS · JavaScript · Bootstrap · React · Next.js
 backend    Node.js
 data       MySQL · MongoDB · MariaDB
 languages  JavaScript · Python · C · Assembly
-tools      Git · GitHub · Replit · emu8086 · Claude Code
+tools      Git · GitHub · Replit · emu8086
 design     Figma · Canva · Illustrator · Photoshop · Tinkercad
 ```
 
@@ -23,9 +23,9 @@ design     Figma · Canva · Illustrator · Photoshop · Tinkercad
 | --- | --- |
 | [**SkyDrift**](https://github.com/laminoir/3D-game-sky-drift) | 3D flight game in Python + PyOpenGL: gem-collecting and fighter modes, boss fight, missiles, cockpit camera, day/night |
 | [**Banking System**](https://github.com/laminoir/Banking-System) | Written in assembly: account creation, 3-attempt login lockout, deposits, withdrawals, history and daily limits |
-| [**Packet Loss Tracker**](https://github.com/laminoir/packet-loss-tracker) | Full-stack app: Express REST API, SQLite, token auth, tests (built with [Claude Code](https://claude.com/claude-code)) |
-| [**Quiet Hunter**](https://laminoir.github.io/quiet-hunter/) | Installable mobile web app that finds quiet places with on-device audio (built with Claude Code) |
-| [**Attention Packet Loss**](https://laminoir.github.io/attention-loss/) | Your day as a network link: goodput vs. packet loss (built with Claude Code) |
+| [**Packet Loss Tracker**](https://github.com/laminoir/packet-loss-tracker) | Full-stack app: Express REST API, SQLite, token auth, tests |
+| [**Quiet Hunter**](https://laminoir.github.io/quiet-hunter/) | Installable mobile web app that finds quiet places with on-device audio |
+| [**Attention Packet Loss**](https://laminoir.github.io/attention-loss/) | Your day as a network link: goodput vs. packet loss |
 | [**Portfolio**](https://laminoir.github.io) | A site designed as a live network capture, with a working shell |
 
 ## 📡 Find me
