@@ -14,7 +14,7 @@ languages  JavaScript · Python · C · Assembly
 tools      Git · GitHub · Replit · Claude Code
 ```
 
-🎓 **BSc in CSE, BRAC University** (2023 to 2026), major in **Artificial Intelligence & Machine Learning** · Member of BUCC and the BRAC Cultural Club
+🎓 **BSc in CSE, BRAC University** (2023 to 2027), major in **Artificial Intelligence & Machine Learning** · Member of BUCC and the BRAC Cultural Club
 
 ## 🔭 What I've built
 
