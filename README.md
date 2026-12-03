@@ -20,7 +20,7 @@ tools      Git · GitHub · Replit · Claude Code
 
 | Project | What it is |
 | --- | --- |
-| [**SkyDrift**](https://github.com/laminoir/3D-game-sky-drift) | 3D combat flight simulator in OpenGL: flight controls, enemy AI, waves, homing missiles, cameras and a radar HUD |
+| [**SkyDrift**](https://github.com/laminoir/3D-game-sky-drift) | 3D flight game in Python + PyOpenGL: gem-collecting and fighter modes, boss fight, missiles, cockpit camera, day/night |
 | [**Banking System**](https://github.com/laminoir/Banking-System) | Written in assembly: account creation, 3-attempt login lockout, deposits, withdrawals, history and daily limits |
 | [**Packet Loss Tracker**](https://github.com/laminoir/packet-loss-tracker) | Full-stack app: Express REST API, SQLite, token auth, tests (built with [Claude Code](https://claude.com/claude-code)) |
 | [**Quiet Hunter**](https://laminoir.github.io/quiet-hunter/) | Installable mobile web app that finds quiet places with on-device audio (built with Claude Code) |
