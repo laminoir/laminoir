@@ -11,7 +11,8 @@ frontend   HTML · CSS · JavaScript · Bootstrap · React · Next.js
 backend    Node.js
 data       MySQL · MongoDB · MariaDB
 languages  JavaScript · Python · C · Assembly
-tools      Git · GitHub · Replit · Claude Code
+tools      Git · GitHub · Replit · emu8086 · Claude Code
+design     Figma · Canva · Illustrator · Photoshop · Tinkercad
 ```
 
 🎓 **BSc in CSE, BRAC University** (2023 to 2027), major in **Artificial Intelligence & Machine Learning** · Member of BUAC and the BRAC Cultural Club
