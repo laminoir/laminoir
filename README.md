@@ -15,7 +15,7 @@ tools      Git · GitHub · Replit · emu8086 · Claude Code
 design     Figma · Canva · Illustrator · Photoshop · Tinkercad
 ```
 
-🎓 **BSc in CSE, BRAC University** (2023 to 2027), major in **Artificial Intelligence & Machine Learning** · Member of the BRAC University Adventure Club (BUAC) and the BRAC Cultural Club · 2 years of tutoring (CareTutor certificate) · Certified scout in my younger years
+🎓 **BSc in CSE, BRAC University** (2023 to 2027), major in **Artificial Intelligence & Machine Learning** · Member of the BRAC University Adventure Club (BUAC) and the BRAC Cultural Club · 2 years tutoring English-medium students incl. O Level and A Level (CareTutor certificate) · Certified scout in my younger years
 
 ## 🔭 What I've built
 
