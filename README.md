@@ -1,37 +1,43 @@
 <div align="center">
-  <img src="header.svg" alt="Lamia Chowdhury, full stack developer" width="100%">
+  <a href="https://laminoir.github.io/"><img src="assets/header.svg" alt="Lamia Chowdhury. Software, Web, AI" width="100%"></a>
+  <br><br>
+  <a href="https://laminoir.github.io/"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>
+  <a href="mailto:lamia.chowdhury0014@gmail.com"><img src="assets/btn-email.svg" height="38" alt="Email me"></a>
+  <img src="assets/btn-open.svg" height="38" alt="Open to work">
 </div>
 
-```console
-visitor@lamia ~ % whoami
-lamia chowdhury: CSE student at BRAC University, frontend developer growing into full stack.
+## About me
 
-visitor@lamia ~ % cat stack.txt
-frontend   HTML · CSS · JavaScript · Bootstrap · React · Next.js
-backend    Node.js
-data       MySQL · MongoDB · MariaDB
-languages  JavaScript · Python · C · Assembly
-tools      Git · GitHub · Replit · emu8086
-design     Figma · Canva · Illustrator · Photoshop · Tinkercad
-```
+I'm a Computer Science student at **BRAC University**, majoring in **AI & Machine Learning**. I design and build software people can use, from full-stack web apps to computer vision in the browser and 3D games.
 
-🎓 **BSc in CSE, BRAC University** (2023 to 2027), major in **Artificial Intelligence & Machine Learning** · Member of the BRAC University Adventure Club (BUAC) and the BRAC Cultural Club · 2 years tutoring English-medium students: all subjects at junior level, plus Computer Science, Math and Physics for O Level and A Level (CareTutor certificate) · Certified scout in my younger years
+**I'm open to roles across tech**, including software, web and AI.
 
-## 🔭 What I've built
+## Featured work
 
-| Project | What it is |
+<div align="center">
+  <a href="https://github.com/laminoir/packet-loss-tracker"><img src="assets/packet-loss-tracker.svg" width="400" alt="Packet Loss Tracker: full-stack focus tracker with a REST API, token auth and tests. Node.js, Express, SQLite"></a>
+  <a href="https://laminoir.github.io/focus-guard/"><img src="assets/focus-guard.svg" width="400" alt="Focus Guard, live demo: real-time face detection in the browser. JavaScript, MediaPipe"></a>
+  <a href="https://laminoir.github.io/quiet-hunter/"><img src="assets/quiet-hunter.svg" width="400" alt="Quiet Hunter, live demo: installable app that finds quiet places. Web Audio API, PWA"></a>
+  <a href="https://github.com/laminoir/3D-game-sky-drift"><img src="assets/skydrift.svg" width="400" alt="SkyDrift: 3D flight combat game. Python, PyOpenGL"></a>
+</div>
+
+## What I work with
+
+| Area | Tools |
 | --- | --- |
-| [**SkyDrift**](https://github.com/laminoir/3D-game-sky-drift) | 3D flight game in Python + PyOpenGL: gem-collecting and fighter modes, boss fight, missiles, cockpit camera, day/night |
-| [**Banking System**](https://github.com/laminoir/Banking-System) | Written in assembly: account creation, 3-attempt login lockout, deposits, withdrawals, history and daily limits |
-| [**Packet Loss Tracker**](https://github.com/laminoir/packet-loss-tracker) | Full-stack app: Express REST API, SQLite, token auth, tests |
-| [**Quiet Hunter**](https://laminoir.github.io/quiet-hunter/) | Installable mobile web app that finds quiet places with on-device audio |
-| [**Attention Packet Loss**](https://laminoir.github.io/attention-loss/) | Your day as a network link: goodput vs. packet loss |
-| [**Portfolio**](https://laminoir.github.io) | A site designed as a live network capture, with a working shell |
+| **Languages** | JavaScript · Python · C · Assembly |
+| **Frontend** | React · Next.js · HTML · CSS · Bootstrap |
+| **Backend** | Node.js · Express · REST APIs |
+| **Data** | MySQL · MongoDB · MariaDB · SQLite |
+| **Design** | Figma · Illustrator · Photoshop · Canva |
 
-## 📡 Find me
+## Background
 
-- ✉️ lamia.chowdhury0014@gmail.com
-- 🌐 Portfolio: **[laminoir.github.io](https://laminoir.github.io)** (try typing `hire` in the shell)
-- 🎯 Looking for a **frontend or full stack developer** role
+- **BSc in Computer Science and Engineering**, BRAC University, 2023 to 2027
+- **Tutor for 2 years**: Computer Science, Math and Physics for O Level and A Level students (CareTutor certified)
+- **Member** of the BRAC University Adventure Club and BRAC Cultural Club
 
-<sub>`EOF — 0 packets dropped`</sub>
+<div align="center">
+  <br>
+  <b>Let's work together: <a href="mailto:lamia.chowdhury0014@gmail.com">lamia.chowdhury0014@gmail.com</a></b>
+</div>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Lamia Chowdhury. Software, Web, AI">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1a1023"/><stop offset="1" stop-color="#38203f"/></linearGradient>
+<linearGradient id="n"><stop stop-color="#fbf3f8"/><stop offset=".55" stop-color="#d9c8f7"/><stop offset="1" stop-color="#f3b3c9"/></linearGradient>
+<radialGradient id="o1"><stop stop-color="#b79cf0" stop-opacity=".45"/><stop offset="1" stop-color="#b79cf0" stop-opacity="0"/></radialGradient>
+<radialGradient id="o2"><stop stop-color="#f09fbb" stop-opacity=".45"/><stop offset="1" stop-color="#f09fbb" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="900" height="280" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#c)"><rect width="900" height="280" fill="url(#bg)"/>
+<circle cx="760" cy="50" r="210" fill="url(#o2)"><animate attributeName="cx" values="760;710;760" dur="14s" repeatCount="indefinite"/></circle>
+<circle cx="610" cy="260" r="200" fill="url(#o1)"><animate attributeName="cx" values="610;670;610" dur="17s" repeatCount="indefinite"/></circle>
+<g fill="none" stroke="#f3d9e6" stroke-opacity=".28"><circle cx="760" cy="140" r="58"/><circle cx="760" cy="140" r="88"/><circle cx="760" cy="140" r="118"/></g>
+<g fill="#fbe6ef"><circle r="5"><animateMotion dur="16s" repeatCount="indefinite" path="M818 140a58 58 0 1 1-116 0a58 58 0 1 1 116 0"/></circle><circle r="4"><animateMotion dur="26s" repeatCount="indefinite" path="M642 140a118 118 0 1 0 236 0a118 118 0 1 0-236 0"/></circle></g></g>
+<text x="56" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" letter-spacing="4" fill="#f0a9c2">HELLO, I'M</text>
+<text x="53" y="158" font-family="Georgia,'Times New Roman',serif" font-size="62" fill="url(#n)">Lamia Chowdhury</text>
+<text x="56" y="206" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#d5c6dd">Software  ·  Web  ·  AI</text>
+</svg>
