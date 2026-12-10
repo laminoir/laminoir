@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://laminoir.github.io/"><img src="assets/header-laptop.svg" alt="Lamia Chowdhury. Software, Web, AI. Illustration of a person working at a laptop" width="100%"></a>
+  <a href="https://laminoir.github.io/"><img src="assets/header-night-desk.svg" alt="Hi, I'm Lamia Chowdhury, full stack developer. Illustration of a person coding at a desk at night" width="100%"></a>
   <br><br>
   <a href="https://laminoir.github.io/"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/lamia-chowdhury-159661452"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
@@ -9,9 +9,9 @@
 
 ## About me
 
-I'm a Computer Science student at **BRAC University**, majoring in **AI & Machine Learning**. I design and build software people can use, from full-stack web apps to computer vision in the browser and 3D games.
+I'm a **full stack developer** and Computer Science student at **BRAC University**, majoring in **AI & Machine Learning**. I'm currently working on my thesis in **image processing with machine learning and AI**.
 
-**I'm open to roles across tech**, including software, web and AI.
+I'm open to **full stack roles**, and to software, web and AI work.
 
 ## Featured work
 
@@ -35,6 +35,7 @@ I'm a Computer Science student at **BRAC University**, majoring in **AI & Machin
 ## Background
 
 - **BSc in Computer Science and Engineering**, BRAC University, 2023 to 2027
+- 🔬 **Undergraduate thesis (in progress)**: Image processing using machine learning and AI
 - **Tutor for 2 years**: Computer Science, Math and Physics for O Level and A Level students (CareTutor certified)
 - **Member** of the BRAC University Adventure Club and BRAC Cultural Club
 
