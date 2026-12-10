@@ -29,6 +29,7 @@ I'm open to **full stack roles**, and to software, web and AI work.
 | **Languages** | JavaScript · Python · C · Assembly |
 | **Frontend** | React · Next.js · HTML · CSS · Bootstrap |
 | **Backend** | Node.js · Express · REST APIs |
+| **AI** | Computer Vision · MediaPipe |
 | **Data** | MySQL · MongoDB · MariaDB · SQLite |
 | **Design** | Figma · Illustrator · Photoshop · Canva |
 
