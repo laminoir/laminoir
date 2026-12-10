@@ -9,9 +9,9 @@
 
 ## About me
 
-I'm a **full stack developer** and Computer Science student at **BRAC University**, majoring in **AI & Machine Learning**.
+I'm a **full stack developer** and Computer Science student at **BRAC University**, majoring in **AI & Machine Learning**, with an interest in **computer vision**.
 
-I'm open to **full stack roles**, and to software, web and AI work.
+I'm open to **full stack roles**, and to software, web, AI and computer vision work.
 
 ## Featured work
 
