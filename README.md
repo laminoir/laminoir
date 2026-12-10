@@ -9,7 +9,7 @@
 
 ## About me
 
-I'm a **full stack developer** and Computer Science student at **BRAC University**, majoring in **AI & Machine Learning**. I'm currently working on my thesis in **image processing with machine learning and AI**.
+I'm a **full stack developer** and Computer Science student at **BRAC University**, majoring in **AI & Machine Learning**.
 
 I'm open to **full stack roles**, and to software, web and AI work.
 
@@ -36,7 +36,6 @@ I'm open to **full stack roles**, and to software, web and AI work.
 ## Background
 
 - **BSc in Computer Science and Engineering**, BRAC University, 2023 to 2027
-- 🔬 **Undergraduate thesis (in progress)**: Image processing using machine learning and AI
 - **Tutor for 2 years**: Computer Science, Math and Physics for O Level and A Level students (CareTutor certified)
 - **Member** of the BRAC University Adventure Club and BRAC Cultural Club
 
