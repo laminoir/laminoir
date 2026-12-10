@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://laminoir.github.io/"><img src="assets/header.svg" alt="Lamia Chowdhury. Software, Web, AI" width="100%"></a>
+  <a href="https://laminoir.github.io/"><img src="assets/header-laptop.svg" alt="Lamia Chowdhury. Software, Web, AI. Illustration of a person working at a laptop" width="100%"></a>
   <br><br>
   <a href="https://laminoir.github.io/"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/lamia-chowdhury-159661452"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
