@@ -16,10 +16,11 @@ I'm open to **full stack roles**, and to software, web, AI and computer vision w
 ## Featured work
 
 <div align="center">
+  <a href="https://github.com/laminoir/3D-game-sky-drift"><img src="assets/skydrift.svg" width="400" alt="SkyDrift: 3D flight combat game. Python, PyOpenGL"></a>
+  <a href="https://github.com/laminoir/Banking-System"><img src="assets/banking-system.svg" width="400" alt="Banking System: console banking app with PIN login, account lockout, daily limits and history. 8086 Assembly"></a>
   <a href="https://github.com/laminoir/packet-loss-tracker"><img src="assets/packet-loss-tracker.svg" width="400" alt="Packet Loss Tracker: full-stack focus tracker with a REST API, token auth and tests. Node.js, Express, SQLite"></a>
   <a href="https://laminoir.github.io/focus-guard/"><img src="assets/focus-guard.svg" width="400" alt="Focus Guard, live demo: real-time face detection in the browser. JavaScript, MediaPipe"></a>
   <a href="https://laminoir.github.io/quiet-hunter/"><img src="assets/quiet-hunter.svg" width="400" alt="Quiet Hunter, live demo: installable app that finds quiet places. Web Audio API, PWA"></a>
-  <a href="https://github.com/laminoir/3D-game-sky-drift"><img src="assets/skydrift.svg" width="400" alt="SkyDrift: 3D flight combat game. Python, PyOpenGL"></a>
 </div>
 
 ## What I work with
