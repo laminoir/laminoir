@@ -9,13 +9,14 @@
 
 ## About me
 
-I'm a **full stack developer** and Computer Science student at **BRAC University**, majoring in **AI & Machine Learning**, with an interest in **computer vision**.
+I'm a **full stack developer** (MERN stack) and Computer Science student at **BRAC University**, majoring in **AI & Machine Learning**, with an interest in **computer vision**.
 
-I'm open to **full stack roles**, and to software, web, AI and computer vision work.
+I'm looking for an **internship or junior developer role**, and open to software, web, AI and computer vision work.
 
 ## Featured work
 
 <div align="center">
+  <a href="https://github.com/laminoir/bracu-lost-and-found"><img src="assets/bracu-lost-and-found.svg" width="400" alt="BRACU Lost and Found: MERN stack web app with verified sign-up, ownership checks and match alerts. MongoDB, Express, React, Node.js"></a>
   <a href="https://github.com/laminoir/3D-game-sky-drift"><img src="assets/skydrift.svg" width="400" alt="SkyDrift: 3D flight combat game. Python, PyOpenGL"></a>
   <a href="https://github.com/laminoir/Banking-System"><img src="assets/banking-system.svg" width="400" alt="Banking System: console banking app with PIN login, account lockout, daily limits and history. 8086 Assembly"></a>
   <a href="https://github.com/laminoir/packet-loss-tracker"><img src="assets/packet-loss-tracker.svg" width="400" alt="Packet Loss Tracker: full-stack focus tracker with a REST API, token auth and tests. Node.js, Express, SQLite"></a>
@@ -29,14 +30,14 @@ I'm open to **full stack roles**, and to software, web, AI and computer vision w
 | --- | --- |
 | **Languages** | JavaScript · Python · C · Assembly |
 | **Frontend** | React · Next.js · HTML · CSS · Bootstrap |
-| **Backend** | Node.js · Express · REST APIs |
+| **Backend** | Node.js · Express · REST APIs · Automated testing |
 | **AI** | Computer Vision · MediaPipe |
 | **Data** | MySQL · MongoDB · MariaDB · SQLite |
 | **Design** | Figma · Illustrator · Photoshop · Canva |
 
 ## Background
 
-- **BSc in Computer Science and Engineering**, BRAC University, 2023 to 2027
+- **BSc in Computer Science and Engineering**, BRAC University, 2023 – running
 - **Tutor for 2 years**: Computer Science, Math and Physics for O Level and A Level students (CareTutor certified)
 - **Member** of the BRAC University Adventure Club and BRAC Cultural Club
 
