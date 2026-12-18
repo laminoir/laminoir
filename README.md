@@ -2,7 +2,7 @@
   <a href="https://laminoir.github.io/"><img src="assets/header-night-desk.svg" alt="Hi, I'm Lamia Chowdhury, full stack developer. Illustration of a person coding at a desk at night" width="100%"></a>
   <br><br>
   <a href="https://laminoir.github.io/"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/lamia-chowdhury-159661452"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/lamia-chowdhury-dev/"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
   <a href="mailto:lamia.chowdhury0014@gmail.com"><img src="assets/btn-email.svg" height="38" alt="Email me"></a>
   <img src="assets/btn-open.svg" height="38" alt="Open to work">
 </div>
