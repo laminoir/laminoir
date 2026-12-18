@@ -9,9 +9,9 @@
 
 ## About me
 
-I'm a **full stack developer** (MERN stack) and Computer Science student at **BRAC University**, with an interest in **computer vision**.
+I'm a **full stack developer** (MERN stack) and Computer Science student at **BRAC University**, majoring in **AI & Machine Learning**, with an interest in **computer vision**.
 
-I'm looking for an **internship or junior developer role**, and open to software, web and computer vision work.
+I'm looking for an **internship or junior developer role**, and open to software, web, AI and computer vision work.
 
 ## Featured work
 
@@ -31,7 +31,7 @@ I'm looking for an **internship or junior developer role**, and open to software
 | **Languages** | JavaScript · Python · C · Assembly |
 | **Frontend** | React · Next.js · HTML · CSS · Bootstrap |
 | **Backend** | Node.js · Express · REST APIs · Automated testing |
-| **Vision** | Computer Vision · MediaPipe |
+| **AI** | Computer Vision · MediaPipe |
 | **Data** | MySQL · MongoDB · MariaDB · SQLite |
 | **Design** | Figma · Illustrator · Photoshop · Canva |
 
