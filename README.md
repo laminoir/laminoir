@@ -37,7 +37,7 @@ I'm looking for an **internship or junior developer role**, and open to software
 
 ## Background
 
-- **BSc in Computer Science and Engineering**, BRAC University, 2023 – running
+- **BSc in Computer Science and Engineering**, BRAC University, 2023 – present · expected graduation 2027
 - **Tutor for 2 years**: Computer Science, Math and Physics for O Level and A Level students (CareTutor certified)
 - **Member** of the BRAC University Adventure Club and BRAC Cultural Club
 
