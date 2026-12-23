@@ -16,6 +16,7 @@ I'm looking for an **internship or junior developer role**, and open to software
 ## Featured work
 
 <div align="center">
+  <a href="https://github.com/laminoir/document-intelligence-system"><img src="assets/document-intelligence.svg" width="400" alt="Document Intelligence: reads invoices and receipts, checks each value and flags doubtful ones for review. Python, FastAPI, React, PostgreSQL"></a>
   <a href="https://github.com/laminoir/bracu-lost-and-found"><img src="assets/bracu-lost-and-found.svg" width="400" alt="BRACU Lost and Found: MERN stack web app with verified sign-up, ownership checks and match alerts. MongoDB, Express, React, Node.js"></a>
   <a href="https://github.com/laminoir/3D-game-sky-drift"><img src="assets/skydrift.svg" width="400" alt="SkyDrift: 3D flight combat game. Python, PyOpenGL"></a>
   <a href="https://github.com/laminoir/Banking-System"><img src="assets/banking-system.svg" width="400" alt="Banking System: console banking app with PIN login, account lockout, daily limits and history. 8086 Assembly"></a>
@@ -30,9 +31,10 @@ I'm looking for an **internship or junior developer role**, and open to software
 | --- | --- |
 | **Languages** | JavaScript · Python · C · Assembly |
 | **Frontend** | React · Next.js · HTML · CSS · Bootstrap |
-| **Backend** | Node.js · Express · REST APIs · Automated testing |
-| **AI** | Computer Vision · MediaPipe |
-| **Data** | MySQL · MongoDB · MariaDB · SQLite |
+| **Backend** | Node.js · Express · FastAPI · REST APIs · Automated testing |
+| **AI** | Computer Vision · MediaPipe · OCR · Document extraction |
+| **Data** | PostgreSQL · MySQL · MongoDB · MariaDB · SQLite |
+| **DevOps** | Docker · GitHub Actions |
 | **Design** | Figma · Illustrator · Photoshop · Canva |
 
 ## Background
