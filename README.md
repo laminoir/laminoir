@@ -40,7 +40,7 @@ I'm looking for a **full stack or MERN internship or junior developer role**.
 ## Background
 
 - **BSc in Computer Science and Engineering**, BRAC University, 2023 – present · expected graduation 2027
-- **Student Counsellor & Admissions Officer (Internship)**, Study First Info Ltd., Dhaka · Dec 2026 – present
+- **Student Counsellor & Admissions Officer (Internship)**, Study First Info Ltd., Dhaka · Dec 2026
 - **Tutor for 2 years**: Computer Science, Math and Physics for O Level and A Level students (CareTutor certified)
 - **Member** of the BRAC University Adventure Club and BRAC Cultural Club
 
