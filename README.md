@@ -48,3 +48,7 @@ I'm looking for a **full stack or MERN internship or junior developer role**.
   <br>
   <b>Let's work together: <a href="mailto:lamia.chowdhury0014@gmail.com">lamia.chowdhury0014@gmail.com</a></b>
 </div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=laminoir&label=Profile%20views&color=6e7781&style=flat" alt="Profile views">
+</p>
